@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="generator" content="finn-ui-vista v0.3.0 · © Finn">
+<title>UI 预览</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./vista.css">
+</head>
+<body>
+<aside id="rail" aria-label="Vista">
+  <nav id="modes" aria-label="预览视图" class="glass"></nav>
+  <button id="directory" type="button" class="glass" aria-controls="shelf"></button>
+  <div id="paging" role="group" aria-label="翻页" class="glass tools"></div>
+  <div class="grow"></div>
+  <button id="reset" type="button" class="glass" hidden></button>
+  <div class="tools glass" id="displayTools" role="group" aria-label="画面显示"></div>
+  <div class="tools glass" id="mouseTools" role="group" aria-label="鼠标模式"></div>
+  <button id="settingsToggle" class="glass" aria-controls="inspector" type="button" aria-expanded="false"></button>
+  <button id="keys" type="button" aria-haspopup="dialog"></button>
+</aside>
+<div id="dock">
+<aside id="shelf" hidden>
+  <div id="shelfInner" class="glass">
+    <div class="sidehead"><strong id="headline"></strong><button id="fold" type="button"></button></div>
+    <nav id="tree"></nav>
+  </div>
+</aside>
+<aside id="inspector" class="glass" hidden>
+  <div class="sidehead"><strong id="settingsTitle"></strong><button id="foldSettings" type="button"></button></div>
+  <div id="controlBody">
+    <div id="environment" aria-label="观看环境"></div>
+  </div>
+</aside>
+</div>
+<main id="stage">
+  <section id="canvas">
+    <div id="mosaic" role="group" hidden></div>
+  </section>
+  <aside id="reader" aria-label="需求文档" hidden>
+    <div class="reader-tools">
+      <strong>PRD 原文</strong>
+      <button id="less" aria-label="缩小字号">A−</button><button id="more" aria-label="增大字号">A+</button>
+      <a hidden id="origin" class="open" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+    <div class="paper-viewport"></div>
+  </aside>
+<div id="gestures" hidden><svg id="ink" xmlns="http://www.w3.org/2000/svg"></svg><i id="dot"></i></div>
+</main>
+<div id="magnify" role="group" class="glass" popover="auto"></div>
+<div id="tip" role="status" hidden></div>
+<dialog id="dialog" aria-labelledby="modalLabel">
+  <div class="dialogtop"><h2 id="modalLabel"></h2><button id="close"></button></div>
+  <div id="body"></div>
+</dialog>
+<script type="module" src="./workbench.js"></script>
+</body>
+</html>

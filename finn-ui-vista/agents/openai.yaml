@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finn UI Vista"
+  short_description: "把一份 UI 交付接入本地预览，定位批注并复看同一地址"
+  default_prompt: "用 $finn-ui-vista 预览这次 UI 交付，确认画面可以操作，说明能否在原位批注。"

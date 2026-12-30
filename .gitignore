@@ -1,0 +1,6 @@
+/.local/
+/.vista-covers/
+/docs/preview-checks.md
+/.venv/
+__pycache__/
+*.py[cod]
